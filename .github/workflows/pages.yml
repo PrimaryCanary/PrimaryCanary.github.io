@@ -30,7 +30,7 @@ jobs:
           go-version-file: loxogon/loxogon/go.mod
 
       - name: Build Loxogon WebAssembly interpreter
-        working-directory: loxogon/loxogon
+        working-directory: loxogon
         run: make loxogon-wasm
 
       - name: Prepare Pages files
